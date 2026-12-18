@@ -102,7 +102,7 @@ def main():
     # Predictor
     net_scale = 150.
 
-    pred = hsi.networks.RFFMLP([3, 512, 512, 512, 512, 512, len(library) + len(dynamic)],
+    pred = hsi.networks.RFFMLP([3, 512, 512, 512, 512, 512, 512, len(library) + len(dynamic)],
                               activation = torch.nn.GELU(),
                               dtype = torch.complex64,
                               scale = net_scale).to(device)
